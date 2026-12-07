@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I'm **Yamil**, an Informatics Engineering student focused on building **AI-assisted workflows, cloud architectures, and secure systems**. 
+I'm **Yamil**, a Computer Science student focused on building **AI-assisted workflows, cloud architectures, and secure systems**. 
 
 - 🔭 **Focus:** AI Agents, Cloud Infrastructure & Cybersecurity
 - 🛠️ **Tech Stack:** Linux (Debian/Linux Mint), Opencode, Python, SQL & Cloud Services
